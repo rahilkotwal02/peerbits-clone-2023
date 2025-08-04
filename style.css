@@ -1,0 +1,842 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-wrap: normal;
+    
+}
+@media (min-width: 1400px) {
+.container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+    max-width: 1320px;
+ }
+}
+
+@media (max-width: 600px) {
+    /* Styles for screens less than 600px wide */
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    /* Styles for screens between 601px and 1024px wide */
+}
+
+@media (min-width: 1025px) {
+    /* Styles for screens wider than 1025px */
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 1140px;
+}
+
+.navbar {
+    height: 60px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 40px;
+    margin-top: 30px;
+
+
+}
+
+.nav-logo {
+
+    width: 120px;
+    margin-right: 200px;
+}
+
+.logo img{
+   
+    width: 150px;
+}
+
+.nav-ops li {
+    color: #545454;
+    display: inline;
+    padding-left: 15px;
+ padding-right: 15px;
+    position: relative;
+   
+    justify-content: space-between;
+    
+    
+}
+.nav-ops{
+    position: relative;
+    right: 60px;
+}
+.nav-ops a{
+    text-decoration: none;
+    color: #51555C;
+}
+
+.inquire button {
+    padding-top: 7px;
+    padding-bottom: 7px;
+    border-radius: 20px;
+    width: 140px;
+    border-color: #42b847;
+    background-color: #e8fce9;
+    color: #42b847;
+    border: 1px solid #42b847;
+    font-size: 17px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.inquire button:hover {
+    background-color: #42b847;
+    color: white;
+    transition: 1s;
+}
+
+.panel {
+    text-align: center;
+    justify-content: center;
+ 
+}
+
+.panel1 h6 {
+    font-weight: lighter;
+    font-size: 1.2rem;
+    color: #545454;
+    margin-top: 130px;
+    opacity: 0.9;
+    letter-spacing: 3px;
+    word-spacing: 5px;
+   
+}
+
+.panel1 h2 {
+    font-size: 70px;
+    font-weight: 500;
+    
+    margin-top: 20px;
+
+}
+
+.panel span {
+    color: #42b847;
+}
+
+.panel2 p {
+    color: #545454;
+    margin-top: 30px;
+    font-size: 20px;
+    letter-spacing: 0.7px;
+    margin-bottom: 180px;
+    line-height: 1.4;
+    font-weight: 400;
+}
+.software10{
+   background-color: #f9f9f9;
+   padding: 60px 0px;
+   
+}
+.software {
+    margin-top: 0px;
+
+
+    
+}
+
+.heading h2 {
+    font-size: 2.75rem;
+   font-weight: 500;
+    padding-top: 25px;
+}
+
+.heading span {
+    color: #42b847;
+}
+
+.heading p {
+    margin-top: 25px;
+    
+    color: #545454;
+    font-size: 1.25rem;
+    padding-bottom: 41px;
+   
+}
+
+.shop-section {
+    display: flex;
+    flex-wrap: wrap;
+    padding-bottom: 80px;
+    justify-content: space-between;
+    gap: 20px;
+    
+}
+
+.box {
+    padding: 17px 25px;
+    width: 27.5%;
+    background-color: white;
+    border-radius: 7px;
+    
+}
+
+.box h2 {
+    font-weight: 500;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.box p {
+    color: #545454;
+    
+   padding-bottom: 15px;
+    line-height: 1.8;
+    font-size: 16px;
+
+}
+
+.icons a {
+    text-align: center;
+    
+    color: #adacac;
+    font-size: 23px;
+}
+
+.developer {
+    margin-top: 18px;  
+    padding-bottom: 12px ;
+
+}
+.icons a{
+    border: 1px solid #adacac;
+    height: 41px;
+    width: 41px;
+    border-radius: 50%;
+    line-height: 41px;
+    font-weight: 23px;
+    margin-left: 5px;
+
+}
+.icons{
+    color: #545454;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.developer span {
+    
+    color: #42b847;
+}
+
+.developer span:hover {
+    color: blue;
+    transition: .5s;
+}
+
+.developer span::after {
+    width: 10px;
+}
+
+
+
+.value h2 {
+    font-size: 35px;
+    margin: 15px;
+}
+
+.value span {
+    color: #42b847;
+
+
+}
+
+.value p {
+    color: #545454;
+    margin: 15px;
+
+}
+.client10{
+    background-color: white;
+    margin-bottom: 70px;
+}
+
+.clientheading {
+    padding-top: 80px;
+   
+}
+
+.clientheading h2 {
+    font-size: 2.75rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    
+    
+}
+
+.clientheading span {
+   
+    color: #42b847;
+}
+
+.clientheading p {
+    margin-top: 25px;
+    color: #545454;
+    font-size: 1.25rem;
+    padding-bottom: 12px;
+   
+}
+
+.client {
+    display: flex;
+    justify-content: baseline;
+    ;
+}
+
+.value {
+    height: 250px;
+    width: 29%;
+    background-color: white;
+    padding: 20px;
+}
+
+.image img {
+    height: 300px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    width: 360px;
+    position: absolute;
+    border-radius: 7px;
+}
+
+.ytlogo {
+    position: relative;
+    left: 292px;
+    bottom: 45px;
+    font-size: 35px;
+    color: red;
+
+}
+.about-1{
+    position: relative;
+}
+.about-1 p{
+    position: relative;
+    top: 260px;
+   font-size: 15px;
+    width: 360px;
+    color: #51555C;
+right: 10px;
+line-height: 1.6;
+word-spacing: 2px;
+
+
+}
+.about {
+    color: white;
+    background-color: rgba(0,0,0,.6);
+    height: 66px;
+    width: 346px;
+    position: relative;
+   top: 240px;
+    opacity: 0.89;
+    border-bottom-right-radius: 7px;
+    border-bottom-left-radius: 7px;
+    padding-left: 14px;
+    padding-top: 10px;
+
+  
+}
+
+.about h3 {
+    font-weight: 600;
+    line-height: 1.3;
+    margin-bottom: 6px;
+}
+
+.about label {
+   
+    font-size: 14px;
+    font-weight: lighter;
+    letter-spacing: 0.5px;
+}
+
+
+
+
+.developer1 {
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    top: 100px;
+    margin-bottom: 200px;
+    
+}
+
+.developer1 span {
+
+    color: #42b847;
+    font-size: 1rem;
+    word-spacing: 1;
+    margin-top: 100px;
+  
+}
+
+.developer1 span:hover {
+    color: blue;
+    transition: .5s;
+}
+.fact1{
+    background-color: #f9f9f9;
+}
+.facts {
+    
+    padding-top: 80px;
+   
+   padding-bottom: 100px;
+}
+
+.facts h2 {
+    font-size: 2.75rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    
+   
+}
+
+.facts span {
+    color: #42b847
+}
+
+.facts p {
+    margin-top: 25px;
+    color: #545454;
+    font-size: 1.2rem;
+    padding-bottom: 12px;
+    line-height: 1.4;
+   
+}
+
+.bg-content {
+    display: flex;
+    
+    flex-wrap: wrap;
+   padding-top: 25px;
+}
+
+.bg {
+    height: 200px;
+    width: 15%;
+    padding: 25px;
+    border-radius: 10px;
+   
+
+}
+
+.bg1 {
+    background-color: #e6f2f2;
+   margin-right: 7px;
+}
+
+.bg2 {
+    background-color: #e0caff;
+    margin-right: 7px;
+}
+
+.bg3 {
+    background-color: #f5ecc9;
+    margin-right: 7px
+}
+
+.bg4 {
+    background-color: #c6d7ff;
+    margin-right: 7px
+}
+
+.bg5 {
+    background-color: #fcb5c7;
+    margin-right: 7px
+}
+
+.bg6 {
+    background-color: #f5ecc9;
+    margin-top: 5px;
+    margin-right: 7px
+}
+
+.bg7 {
+    background-color: #efefef;
+    height: 200px;
+    width: 35%;
+
+    margin-top: 5px;
+    margin-right: 7px
+}
+
+.bg8 {
+    background-color: #e0caff;
+    margin-top: 5px;
+    margin-right: 7px
+}
+
+.bg9 {
+    background-color: #ffc873;
+    margin-top: 5px;
+    margin-right: 7px
+}
+
+.bg-logo {
+    padding-top: 15px;
+    padding-left: 15px;
+    font-size: 50px;
+    color: rgb(43, 42, 42);
+}
+
+.bg6 h2{
+    color: black;
+    padding-top: 15px;
+    font-size: 28px;
+    position: relative;
+    right:  9px;
+    font-weight: bold;
+
+}
+.bg6 h3{
+    position: relative;
+    
+    padding-top: 10px;
+    font-weight: 100;
+    font-weight: bold;
+}
+
+
+.bg-logo1 {
+    font-size: 60px;
+    position: relative;
+    top: 60px;
+    right: 17px;
+    margin-left: 18px;
+}
+
+.bg h2 {
+    color: black;
+    position: relative;
+    padding-top: 15px;
+    font-weight: bold;
+   
+}
+
+.bg7 h2 {
+    position: relative;
+    left: 50px;
+    bottom: 65px;
+    margin: 20px 20px 0px 20px;
+    font-weight: bold;
+}
+
+.bg7 h3 {
+    position: relative;
+    bottom: 65px;
+    left: 120px;
+    font-weight: bold;
+    
+}
+
+.bg h3 {
+    position: relative;
+    bottom: 25px;
+    padding-top: 10px;
+    font-weight: 100;
+    font-weight: bold;
+
+}
+
+.ourclients {
+   
+    margin-top: 50px;
+}
+
+.ourclients h2 {
+    font-size: 2.75rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    margin-top: 50px;
+
+}
+
+.ourclients span {
+    color: #42b847
+}
+
+.ourclients p {
+    margin-top: 25px;
+    color: #545454;
+    font-size: 1.2rem;
+    padding-bottom: 12px;
+    line-height: 1.4;
+   
+   
+}
+
+.img-clients {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 50px;
+}
+
+
+.clients {
+
+    width: 22%;
+    padding: 10px;
+}
+
+.viewmore {
+
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    top: 50px;
+    margin-bottom: 150px;
+}
+
+
+.viewmore span {
+
+    color: #42b847;
+}
+
+.viewmore span:hover {
+    color: blue;
+
+}
+.resource10 {
+    background-color: #f9f9f9;
+    padding-top: 40px;
+    padding-bottom: 90px;
+    
+}
+
+.resource h2 {
+ 
+    font-size: 2.75rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    margin-top: 50px;
+
+    
+}
+
+.resource span {
+    color: #42b847
+}
+
+.resource p {
+    margin-top: 25px;
+    color: #545454;
+    font-size: 1.15rem;
+    padding-bottom: 32px;
+    line-height: 1.4;  
+}
+
+.resource1 {
+    display: flex;
+   flex-wrap: wrap;
+  
+    justify-content: space-between;
+}
+
+
+.company {
+   border: 1px solid transparent;
+ background-color: white;
+   margin-top: 25px;
+  border-radius: 10px;
+   padding-right: 45px;
+   width:15%;   
+
+}
+.company20{
+    background-color: #f9f9f9;
+}
+.industries{
+    margin-top: 100px;
+    padding-bottom: 50px;
+  }
+.industries h2{
+    color: #545454; 
+    font-size: 2.75rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    margin-top: 50px;
+
+    
+}
+.industries span{
+    color: #42b847
+}
+.industries nav{
+margin-top: 35px;
+    color: #545454;
+    font-size: 1.15rem;
+    padding-bottom: 32px;
+    line-height: 1.4;  
+}
+.indus{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.indus-box{
+    margin-top: 50px;
+    height: 200px;
+    width: 29%;
+    background-color: #f9f9f9;
+    
+    padding: 15px 15px 75px 20px;
+    border-radius: 10px;
+}
+.logo11 i{
+    position: relative;
+     left: 2PX;
+}
+.logo31 i{
+    position: relative;
+    left: 5px;
+    top: 2px;
+   
+}
+.logo21 i{
+    position: relative;
+    left: 8px;
+
+
+}
+.indus-logo{
+    
+    color: #42b847;
+    font-weight: 200;
+    position: relative;   
+    top: 20px;
+  
+    display: flex;
+    align-items: center;
+  
+}
+.indus-logo a{
+    border: 1px dotted #545454;
+    height: 42px;
+    width: 42px;
+    border-radius: 50%;
+   padding: 5px;
+    line-height: 41px;
+    font-size: 27px;
+}
+.abt h3{
+margin-left: 3px;
+position: relative;
+bottom: 20px;
+font-weight: 500;
+}
+.abt p{
+font-weight: 100;
+word-spacing: 1px;
+line-height: 1.4;
+font-size: 15px;
+color: #545454;
+}
+.stories{
+    padding-top: 50px;
+    margin-top: 50px;
+  }
+  .stories10{
+    background-color: #f9f9f9;
+    padding-bottom: 100px;
+  }
+.stories h2{
+color: #545454; 
+    font-size: 2.75rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    margin-top: 40px;
+
+    
+}
+.stories span{
+    color: #42b847
+}
+.stories nav{ 
+ color: #545454;
+    font-size: 1.25rem;
+    line-height: 1.4;  
+
+  
+}
+.sucess{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  
+}
+.stry-img img{
+    
+    height: 300px;
+    width:540px;
+    position: relative;
+    bottom: 90px;
+    right: 250px;
+    border-radius: 7px;
+}
+.stry-img{
+    position: relative;
+    margin-top: 50px;
+   left: 100px;
+    width:40%;
+     margin-left: 110px;
+    padding: 15px;
+}
+.story-box{
+    background-color: white;
+    margin-top: 50px;
+    height: 270px;
+    width:45%;
+   border-radius: 7px;
+ padding-bottom: 5px;
+    padding-left: 25px;
+    padding-top: 25px;
+    
+    position: relative;
+    
+}
+.stry h3{
+    font-weight: 400;
+    font-size: 1.4rem;
+    line-height: 1.4;
+    word-spacing: 1px;
+}
+.stry p{
+ 
+    color: #545454;
+       font-size: 1rem;
+       word-spacing: .5;
+       line-height: 1.4;  
+       
+}
+.lastline div{
+    color: #545454;
+    padding-top: 20px;
+padding-bottom: 25px;
+}
+
+
+.lastline nav{
+    color: #42b847;
+    font-size: 1rem;
+    word-spacing: 1px;
+    
+}
+.lastline nav:hover{
+    color: blue;
+    transition: 1s;
+}
+
